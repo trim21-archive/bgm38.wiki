@@ -13,7 +13,7 @@
 这个代码块中的内容会被作为yaml来解析
 
 
-`multi`: 是否多选，目前仅支持单选。
+`multi`: 是否多选，目前仅支持单选，所以该字段暂时会被忽略。
 
 `filter.user_group`一个`int[]`，计入投票的用户组 详情见[官方文档](https://github.com/bangumi/api/blob/master/docs-raw/Define.md#user-group)
 
