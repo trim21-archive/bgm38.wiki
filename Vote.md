@@ -4,7 +4,7 @@
 
 ## 创建投票:
 
-在主楼中插入图片`[IMG]https://api.bgm38.com/bgm.tv/v1/vote/{topic_id}[/IMG]`
+在主楼中插入图片`[IMG]https://api.bgm38.com/bgm.tv/v1/vote/{topic_id}[/IMG]`以展示计票结果
 
 添加一个代码块，以`[code]vote: true`开始。**`vote: true`必需跟`[code]`**在同一行，并且中间**没有空格**
 
