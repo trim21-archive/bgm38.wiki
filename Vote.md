@@ -15,9 +15,9 @@
 
 `multi`: 是否多选，目前仅支持单选，所以该字段暂时会被忽略。
 
-`filter.user_group`一个`int[]`，计入投票的用户组 详情见[官方文档](https://github.com/bangumi/api/blob/master/docs-raw/Define.md#user-group)
+`filter.user_group` 可选项。`int[]`，计入投票的用户组 详情见[官方文档](https://github.com/bangumi/api/blob/master/docs-raw/Define.md#user-group)
 
-`options`: 投票选项，`string[]`。
+`options`: 投票选项，必选，`string[]`。
 
 ## 进行投票
 
@@ -28,3 +28,20 @@
 一个用户的多次有效投票只有出现在网页最下面的那次会被计入
 
 比如，同一个用户在`#1-2`和和`#3-1`均进行了投票，只有`#3-1`的回复会被计入投票
+
+
+## Quick Start
+
+```bbcode
+[IMG]https://api.bgm38.com/bgm.tv/v1/vote/{topic_id}[/IMG]
+
+[code]vote: true
+multi: false
+filter:
+  user_group: [1,2,3,8,9,10,11]
+options:
+  - hello
+  - world
+  - yes
+[/code]
+```
