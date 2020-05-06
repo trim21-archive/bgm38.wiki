@@ -23,6 +23,8 @@
 
 ### Quick Start
 
+替换`{topic_id}`为实际的讨论贴id
+
 ```bbcode
 [IMG]https://api.bgm38.com/bgm.tv/v1/vote/{topic_id}[/IMG]
 
