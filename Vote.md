@@ -17,7 +17,7 @@
 
 `multi`: 是否多选，目前仅支持单选，所以该字段暂时会被忽略。
 
-`filter.user_group` 可选项。`int[]`，计入投票的用户组，默认为所有用户组。详情见[官方文档](https://github.com/bangumi/api/blob/master/docs-raw/Define.md#user-group)
+`filter.user_group` 可选项。`int[]`，计入投票的用户组，留空则为所有用户组。详情见[官方文档](https://github.com/bangumi/api/blob/master/docs-raw/Define.md#user-group)
 
 `options`: 投票选项，必选，`string[]`。
 
