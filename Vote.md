@@ -2,6 +2,8 @@
 
 实际效果: https://bgm.tv/group/topic/350665
 
+由于镜像站的缓存时长和网络原因，可能会有最长两小时的计票延迟
+
 ## 创建投票:
 
 在主楼中插入图片`[IMG]https://api.bgm38.com/bgm.tv/v1/vote/{topic_id}[/IMG]`以展示计票结果
