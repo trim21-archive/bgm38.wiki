@@ -1,6 +1,6 @@
 # 投票功能
 
-实际效果: https://bgm.tv/group/topic/350665#post_1615577
+实际效果: https://bgm.tv/group/topic/350665
 
 ## 创建投票:
 
