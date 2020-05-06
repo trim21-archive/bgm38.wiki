@@ -12,6 +12,8 @@
 
 这个代码块中的内容会被作为yaml来解析
 
+[yaml简介](https://www.ruanyifeng.com/blog/2016/07/yaml.html)
+
 
 `multi`: 是否多选，目前仅支持单选，所以该字段暂时会被忽略。
 
